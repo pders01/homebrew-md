@@ -1,24 +1,24 @@
 class Mdv < Formula
   desc "Terminal markdown viewer with vim keybindings, plus `mdv serve` HTTP mode"
   homepage "https://github.com/pders01/mdv"
-  version "0.32.11"
+  version "0.33.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/pders01/mdv/releases/download/v#{version}/mdv-darwin-arm64.tar.gz"
-      sha256 "59a8b648e4e554391677e40467abb665a0fa6b7dc8984ab55b401d139fc93138"
+      sha256 "eae389cfd50a9211d39d9b5d912d9902e59cbaba40908b5298e3816f44f53e88"
     end
     on_intel do
       url "https://github.com/pders01/mdv/releases/download/v#{version}/mdv-darwin-x64.tar.gz"
-      sha256 "097c3105233496e9afa9a839c5c40eaaf140156804b634c30aa9d6f292575358"
+      sha256 "8564d0709b7ee4bb2b8c0cb2694f8c7a818f18b1bc0a48db6e1539324cb9995e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/pders01/mdv/releases/download/v#{version}/mdv-linux-x64.tar.gz"
-      sha256 "d8c7b982ec9e9277d589878e007168f2e4c19e616dfae4406dd4a5918f2bd0d5"
+      sha256 "8b18601367bb854234e91b6db646f5144a8695464a3732f1ac4691d9b027c3f2"
     end
   end
 
